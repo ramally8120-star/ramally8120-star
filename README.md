@@ -2,9 +2,9 @@
 
 # AZATECH LAB
 
-### Cybersecurity • Python • Linux • Networking • Digital Infrastructure
+### Cybersecurity · Linux · Networking · Python · Digital Infrastructure
 
-**Building practical systems. Understanding how they work. Securing them responsibly.**
+**Building systems, understanding them at the protocol level, securing them responsibly.**
 
 [Portfolio](https://ramally8120-star.github.io/portfolio/) · [Repositories](https://github.com/ramally8120-star?tab=repositories)
 
@@ -12,67 +12,53 @@
 
 ---
 
-## About
+## Profile
 
-I am a developing cybersecurity practitioner and Water Supply Engineering student based in Tanzania. My current work focuses on building strong technical foundations through hands-on projects, controlled labs, and documented experimentation.
+Cybersecurity practitioner in development, based in Tanzania, with a parallel background in water supply engineering. Work is grounded in fundamentals: protocols, permissions, processes, and the failure modes that follow when any of them are misunderstood.
 
-I value understanding systems at a fundamental level rather than relying on tools I cannot explain.
+Method is consistent across both disciplines — establish the concept, implement it in a controlled environment, test it, document the result and its limitations, then harden it.
 
-- **Cybersecurity focus:** networking, Linux, Python automation, web security fundamentals, and authorized security testing.
-- **Engineering focus:** water supply systems, GIS, technical design, and digital infrastructure.
-- **Current approach:** learn the underlying concept, implement it, test it, document the result, and improve it.
+## Technical focus
 
-## Current technical focus
-
-| Area | Current focus |
+| Domain | Current work |
 |---|---|
-| Linux | Terminal workflows, filesystems, permissions, processes |
-| Networking | TCP/IP, DNS, routing, sockets, ports, HTTP |
-| Python | Core programming, automation, JSON, network scripting |
-| Security | Security fundamentals, controlled labs, evidence-based reporting |
-| Water engineering | GIS, water distribution concepts, engineering calculations |
+| Linux | Filesystem and permission model, process inspection, terminal tooling |
+| Networking | TCP/IP, DNS, routing, socket behaviour, port and HTTP analysis |
+| Python | Core language, automation, JSON handling, network scripting |
+| Security | Reconnaissance, web security fundamentals, authorized testing, evidence-based reporting |
+| Engineering | GIS, water distribution modelling, hydraulic calculation |
 
-## Selected projects
+## Projects
 
-### NetScope
-A Python learning project focused on collecting and structuring local network information into a JSON report. The project is being developed incrementally to strengthen Python, sockets, and networking fundamentals.
+**NetScope** — Python utility that enumerates local network information and emits a structured JSON report. Developed incrementally against real interfaces to exercise socket handling, data normalisation and report design.
 
-**Status:** In development.
+*Status: active development.*
 
-### Sentinel
-A security-tooling project and development environment. Public descriptions and demonstrations will be added only when they are safe to disclose and accurately reflect implemented functionality.
+**Sentinel** — Security tooling and lab environment. Public documentation is released only once behaviour is implemented and safe to disclose.
 
-**Status:** Private repository / private work.
+*Status: private.*
 
-### Engineering & GIS
-Practical learning in water supply engineering, GIS workflows, and technical design.
+**Engineering & GIS** — Applied work in water supply engineering, GIS workflows and technical design.
 
-**Status:** Learning and project development.
+*Status: ongoing.*
 
-## Tools and technologies
-
-**Currently studying / using**
+## Toolchain
 
 `Python` `Linux` `Windows` `Git` `GitHub` `TCP/IP` `DNS` `JSON`
-
-**Engineering**
-
 `AutoCAD` `ArcGIS Pro` `ArcMap` `EPANET` `Excel`
 
-> These lists describe my current learning and working areas; they are not claims of professional mastery.
+## Operating principles
 
-## Learning principles
+- Fundamentals before tooling; no dependency on a tool whose behaviour cannot be explained.
+- Every claim backed by a reproduction, a log, or a packet capture.
+- Testing confined to authorized scope.
+- Findings reported with impact, evidence and remediation — limitations stated, not omitted.
+- Code written and explained, not copied.
 
-- Understand fundamentals before adopting tools.
-- Build and test practical work regularly.
-- Write and explain my own code.
-- Use authorized environments for security testing.
-- Document findings, limitations, and remediation clearly.
+## Contact
 
-## Find my work
-
-- Portfolio: https://ramally8120-star.github.io/portfolio/
-- GitHub repositories: https://github.com/ramally8120-star?tab=repositories
+- Portfolio — https://ramally8120-star.github.io/portfolio/
+- Repositories — https://github.com/ramally8120-star?tab=repositories
 
 <div align="center">
 
