@@ -6,7 +6,7 @@
 
 **Building systems, understanding them at the protocol level, securing them responsibly.**
 
-[Portfolio](https://ramally8120-star.github.io/portfolio/) · [Repositories](https://github.com/ramally8120-star?tab=repositories)
+[Portfolio](https://azatechlab.github.io/portfolio/) · [Repositories](https://github.com/azatechlab?tab=repositories)
 
 </div>
 
@@ -57,8 +57,8 @@ Method is consistent across both disciplines — establish the concept, implemen
 
 ## Contact
 
-- Portfolio — https://ramally8120-star.github.io/portfolio/
-- Repositories — https://github.com/ramally8120-star?tab=repositories
+- Portfolio — https://azatechlab.github.io/portfolio/
+- Repositories — https://github.com/azatechlab?tab=repositories
 
 <div align="center">
 
